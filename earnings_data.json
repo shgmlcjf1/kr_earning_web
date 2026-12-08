@@ -1,7 +1,7 @@
 {
   "status": "000",
   "message": "정상",
-  "updatedAt": "2026-12-08T05:44:05.769091",
+  "updatedAt": "2026-12-09T04:29:50.771520",
   "count": 96,
   "items": [
     {
@@ -8372,5 +8372,336 @@
       "summary": "[10/08 공시] 반도체 DS부문 호조로 3Q 영업이익 107.4조원(컨센 상회) 달성."
     }
   ],
-  "list": []
+  "list": [
+    {
+      "corp_code": "00210740",
+      "corp_name": "대화제약",
+      "stock_code": "067080",
+      "corp_cls": "K",
+      "report_nm": "불성실공시법인지정              (공시번복 1건, 공시불이행 1건)",
+      "rcept_no": "20261208900762",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00896753",
+      "corp_name": "에코글로우",
+      "stock_code": "159910",
+      "corp_cls": "K",
+      "report_nm": "기타시장안내              (상장적격성 실질심사 관련안내)",
+      "rcept_no": "20261208900763",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00530413",
+      "corp_name": "더코디",
+      "stock_code": "224060",
+      "corp_cls": "K",
+      "report_nm": "기타시장안내              (상장적격성 실질심사 관련안내)",
+      "rcept_no": "20261208900761",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00896753",
+      "corp_name": "에코글로우",
+      "stock_code": "159910",
+      "corp_cls": "K",
+      "report_nm": "불성실공시법인지정              (공시불이행 3건)",
+      "rcept_no": "20261208900760",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00896753",
+      "corp_name": "에코글로우",
+      "stock_code": "159910",
+      "corp_cls": "K",
+      "report_nm": "주권매매거래정지              (상장적격성 실질심사 대상 (사유발생))",
+      "rcept_no": "20261208900759",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00530413",
+      "corp_name": "더코디",
+      "stock_code": "224060",
+      "corp_cls": "K",
+      "report_nm": "불성실공시법인지정              (공시번복 3건, 공시변경 1건)",
+      "rcept_no": "20261208900758",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00530413",
+      "corp_name": "더코디",
+      "stock_code": "224060",
+      "corp_cls": "K",
+      "report_nm": "주권매매거래정지              (상장적격성 실질심사 대상 (사유발생))",
+      "rcept_no": "20261208900757",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00120906",
+      "corp_name": "에스아이리소스",
+      "stock_code": "065420",
+      "corp_cls": "K",
+      "report_nm": "단일판매ㆍ공급계약해지              ",
+      "rcept_no": "20261208900746",
+      "flr_nm": "에스아이리소스",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "01409022",
+      "corp_name": "페니트리움바이오",
+      "stock_code": "187660",
+      "corp_cls": "K",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_no": "20261208900751",
+      "flr_nm": "페니트리움바이오",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "02042949",
+      "corp_name": "한화머시너리앤서비스홀딩스",
+      "stock_code": "0220W0",
+      "corp_cls": "Y",
+      "report_nm": "[기재정정]소송등의제기ㆍ신청(일정금액이상의청구)(자회사의 주요경영사항)              ",
+      "rcept_no": "20261208800740",
+      "flr_nm": "한화머시너리앤서비스홀딩스",
+      "rcept_dt": "20261208",
+      "rm": "유"
+    },
+    {
+      "corp_code": "01405585",
+      "corp_name": "윙스풋",
+      "stock_code": "335870",
+      "corp_cls": "K",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_no": "20261208900733",
+      "flr_nm": "윙스풋",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "01188730",
+      "corp_name": "SK시그넷",
+      "stock_code": "260870",
+      "corp_cls": "N",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_no": "20261208600721",
+      "flr_nm": "SK시그넷",
+      "rcept_dt": "20261208",
+      "rm": "넥"
+    },
+    {
+      "corp_code": "01188730",
+      "corp_name": "SK시그넷",
+      "stock_code": "260870",
+      "corp_cls": "N",
+      "report_nm": "주주총회소집결의              ",
+      "rcept_no": "20261208600719",
+      "flr_nm": "SK시그넷",
+      "rcept_dt": "20261208",
+      "rm": "넥"
+    },
+    {
+      "corp_code": "01188730",
+      "corp_name": "SK시그넷",
+      "stock_code": "260870",
+      "corp_cls": "N",
+      "report_nm": "주권매매거래정지              (피흡수합병 결정)",
+      "rcept_no": "20261208600730",
+      "flr_nm": "코넥스시장",
+      "rcept_dt": "20261208",
+      "rm": "넥"
+    },
+    {
+      "corp_code": "01669794",
+      "corp_name": "아이엘로보틱스",
+      "stock_code": "403810",
+      "corp_cls": "N",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "rcept_no": "20261208600736",
+      "flr_nm": "아이엘로보틱스",
+      "rcept_dt": "20261208",
+      "rm": "넥"
+    },
+    {
+      "corp_code": "01089378",
+      "corp_name": "디와이디",
+      "stock_code": "219550",
+      "corp_cls": "K",
+      "report_nm": "주식소각결정              ",
+      "rcept_no": "20261208900682",
+      "flr_nm": "디와이디",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00605522",
+      "corp_name": "아리바이오홀딩스",
+      "stock_code": "290690",
+      "corp_cls": "K",
+      "report_nm": "[기재정정]타법인주식및출자증권취득결정              ",
+      "rcept_no": "20261208900556",
+      "flr_nm": "아리바이오홀딩스",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00364403",
+      "corp_name": "쏠리드",
+      "stock_code": "050890",
+      "corp_cls": "K",
+      "report_nm": "타법인주식및출자증권취득결정              ",
+      "rcept_no": "20261208900712",
+      "flr_nm": "쏠리드",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00249441",
+      "corp_name": "씨씨에스",
+      "stock_code": "066790",
+      "corp_cls": "K",
+      "report_nm": "기타경영사항(자율공시)              (방송미디어통신위원회의 최대주주 등에 대한 시정명령 처분관련 시정명령 취소 상고심 판결)",
+      "rcept_no": "20261208900732",
+      "flr_nm": "씨씨에스",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00276083",
+      "corp_name": "피노",
+      "stock_code": "033790",
+      "corp_cls": "K",
+      "report_nm": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+      "rcept_no": "20261208900710",
+      "flr_nm": "피노",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00144650",
+      "corp_name": "유신",
+      "stock_code": "054930",
+      "corp_cls": "K",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_no": "20261208900701",
+      "flr_nm": "유신",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00613318",
+      "corp_name": "와이지엔터테인먼트",
+      "stock_code": "122870",
+      "corp_cls": "K",
+      "report_nm": "기업설명회(IR)개최              ",
+      "rcept_no": "20261208900723",
+      "flr_nm": "와이지엔터테인먼트",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00136378",
+      "corp_name": "신세계",
+      "stock_code": "004170",
+      "corp_cls": "Y",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_no": "20261208800679",
+      "flr_nm": "신세계",
+      "rcept_dt": "20261208",
+      "rm": "유"
+    },
+    {
+      "corp_code": "00117601",
+      "corp_name": "유안타증권",
+      "stock_code": "003470",
+      "corp_cls": "Y",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_no": "20261208800716",
+      "flr_nm": "유안타증권",
+      "rcept_dt": "20261208",
+      "rm": "유"
+    },
+    {
+      "corp_code": "00442905",
+      "corp_name": "디에스엠",
+      "stock_code": "104040",
+      "corp_cls": "K",
+      "report_nm": "증권발행결과(자율공시)              ",
+      "rcept_no": "20261208900714",
+      "flr_nm": "디에스엠",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00601988",
+      "corp_name": "코난테크놀로지",
+      "stock_code": "402030",
+      "corp_cls": "K",
+      "report_nm": "[기재정정]거래처와의거래중단              ",
+      "rcept_no": "20261208900703",
+      "flr_nm": "코난테크놀로지",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00989664",
+      "corp_name": "코아스템켐온",
+      "stock_code": "166480",
+      "corp_cls": "K",
+      "report_nm": "[기재정정]주주명부폐쇄기간또는기준일설정              ",
+      "rcept_no": "20261208900700",
+      "flr_nm": "코아스템켐온",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "00125080",
+      "corp_name": "AK홀딩스",
+      "stock_code": "006840",
+      "corp_cls": "Y",
+      "report_nm": "타인에대한채무보증결정(자회사의 주요경영사항)              ",
+      "rcept_no": "20261208800666",
+      "flr_nm": "AK홀딩스",
+      "rcept_dt": "20261208",
+      "rm": "유"
+    },
+    {
+      "corp_code": "01267967",
+      "corp_name": "마이크로디지탈",
+      "stock_code": "305090",
+      "corp_cls": "K",
+      "report_nm": "주권매매거래정지기간변경              (상장폐지 사유 발생)",
+      "rcept_no": "20261208900706",
+      "flr_nm": "코스닥시장본부",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    },
+    {
+      "corp_code": "01299203",
+      "corp_name": "그리드위즈",
+      "stock_code": "453450",
+      "corp_cls": "K",
+      "report_nm": "타법인주식및출자증권취득결정              ",
+      "rcept_no": "20261208900673",
+      "flr_nm": "그리드위즈",
+      "rcept_dt": "20261208",
+      "rm": "코"
+    }
+  ]
 }
